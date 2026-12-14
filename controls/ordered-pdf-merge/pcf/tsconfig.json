@@ -1,0 +1,7 @@
+{
+    "extends": "./node_modules/pcf-scripts/tsconfig_base.json",
+    "compilerOptions": {
+        "target": "ES2022",
+        "typeRoots": ["node_modules/@types"]
+    }
+}
