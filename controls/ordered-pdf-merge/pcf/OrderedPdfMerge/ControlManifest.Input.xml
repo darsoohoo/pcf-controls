@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="PdfTools" constructor="OrderedPdfMerge" version="1.1.1"
+    display-name-key="Ordered PDF Merge"
+    description-key="Combines PDF pages in the supplied order and downloads a searchable or flattened PDF in the browser."
+    control-type="standard">
+    <external-service-usage enabled="false" />
+    <property name="Payload" display-name-key="PDF payload"
+      description-key="Ordered JSON array of item IDs and base64 PDF contents."
+      of-type="Multiple" usage="input" required="false" />
+    <property name="FileName" display-name-key="PDF download filename"
+      description-key="Optional filename for the downloaded PDF. A blank value uses merged.pdf."
+      of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="EmptyStateText" display-name-key="Empty state text"
+      description-key="Optional message displayed when the PDF payload is empty."
+      of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="ReadyStateText" display-name-key="Ready state text"
+      description-key="Optional message displayed when the PDF is ready to download."
+      of-type="SingleLine.Text" usage="input" required="false" />
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="ordered-pdf-merge.css" order="1" />
+    </resources>
+  </control>
+</manifest>
